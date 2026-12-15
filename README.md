@@ -1,35 +1,30 @@
-<div align="center">
+# Arthur Ayad
 
-<img width="100%" alt="Arthur Ayad — Development & Technology" src="https://capsule-render.vercel.app/api?type=rect&color=080808&height=190&section=header&text=ARTHUR%20AYAD&fontColor=ffffff&fontSize=44&fontAlignY=43&desc=DEVELOPMENT%20%2F%20TECHNOLOGY&descSize=13&descAlignY=68"/>
+**Software Development**
 
-<sub>BUILD WITH PURPOSE. KEEP IT SIMPLE.</sub>
+Desenvolvimento de aplicações web, ferramentas e soluções digitais.
 
-</div>
+```ts
+const arthur = {
+  focus: ["Web Development", "Software Engineering", "AI"],
+  interests: ["Clean Code", "Architecture", "Automation"],
+  mindset: "Build. Learn. Iterate."
+};
+```
 
-<br>
+### Engineering
 
-### Sobre mim
+- Desenvolvimento de aplicações e interfaces web
+- Integração de serviços e automação de processos
+- Exploração de inteligência artificial aplicada a software
 
-Exploro tecnologia e desenvolvimento de soluções digitais, transformando ideias em projetos e aprendendo na prática.
+### GitHub activity
 
-Tenho interesse em aplicações web, automação e inteligência artificial, com atenção à simplicidade e à experiência de uso.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=arthurayad&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=aaaaaa&hide_rank=true">
+  <img alt="GitHub activity statistics" src="https://github-readme-stats.vercel.app/api?username=arthurayad&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=444444&icon_color=555555&hide_rank=true">
+</picture>
 
 ---
 
-### Foco
-
-`Desenvolvimento web` · `Soluções digitais` · `Inteligência artificial`
-
----
-
-### Projetos
-
-Este espaço está sendo reorganizado para receber novos projetos e experimentos selecionados.
-
----
-
-<div align="center">
-
-<sub>ARTHUR AYAD / GITHUB</sub>
-
-</div>
+<sub>Always building. Always learning.</sub>
